@@ -7,4 +7,16 @@ export default defineConfig({
   server: {
     port: 3000,
   },
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks: undefined,
+      },
+    },
+  },
+  // Configuración para SPA - redirige todas las rutas al index.html
+  preview: {
+    port: 4173,
+    strictPort: true,
+  },
 })
