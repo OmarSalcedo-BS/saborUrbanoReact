@@ -60,12 +60,12 @@ const Footer = () => {
               </div>
               <div className="flex items-center space-x-3">
                 <i className="fas fa-map-marker-alt text-primary"></i>
-                <span className="text-cream">Calle 111 # 46 -08</span>
+                <span className="text-cream">Calle 48DD # 99CC-31</span>
               </div>
               <div className="flex items-center space-x-3">
                 <i className="fas fa-clock text-primary"></i>
                 <div className="text-cream">
-                  <div>Lun - Dom: 11:00 AM - 10:00 PM</div>
+                  <div>Viernes - Domingo: 06:00 PM - 12:00 AM</div>
                   <div className="text-sm">Domicilio hasta las: 11:00 PM</div>
                 </div>
               </div>
