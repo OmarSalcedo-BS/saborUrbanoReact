@@ -44,7 +44,7 @@ const Contact = () => {
     {
       icon: 'fas fa-clock',
       title: 'Horarios',
-      content: 'Lun - Dom: 11:00 AM - 10:00 PM\nDomicilio hasta las: 11:00 PM'
+      content: 'Viernes - Domingo: 06:00 pm - 12:00 AM\nDomicilio hasta las: 11:00 PM'
     }
   ]
 
