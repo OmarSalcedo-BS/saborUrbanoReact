@@ -29,7 +29,7 @@ const Contact = () => {
     {
       icon: 'fas fa-map-marker-alt',
       title: 'Dirección',
-      content: 'Calle 111 # 46 -08, Medellín, Colombia'
+      content: 'Calle 48DD # 99CC-31, Medellín, Colombia'
     },
     {
       icon: 'fas fa-phone',
